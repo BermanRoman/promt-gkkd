@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Путь покупателя в воронке ГККД</title>
+  <desc id="d">Человек проходит пять участков: вход, прогрев, продажа, сопровождение и рост. После роста данные возвращаются к началу, и воронка докручивается.</desc>
+  <style>
+    .bg{fill:#ffffff}
+    .card{fill:#f4f6fb;stroke:#d5dbe8;stroke-width:1.5}
+    .num{fill:#3b5bdb;font:700 15px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .ttl{fill:#1c2333;font:700 18px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .sub{fill:#5b6478;font:400 13px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .road{fill:none;stroke:#c9d2e6;stroke-width:4;stroke-linecap:round}
+    .loop{fill:none;stroke:#f08c00;stroke-width:2.5;stroke-dasharray:7 7}
+    .looptxt{fill:#c46a00;font:600 13px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .dot{fill:#3b5bdb}
+    .halo{fill:#3b5bdb;opacity:.18}
+    .icon{fill:none;stroke:#3b5bdb;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .flow{animation:dash 1.6s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-28}}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#0d1117}.card{fill:#161b22;stroke:#30363d}.ttl{fill:#e6edf3}.sub{fill:#9aa4b2}
+      .road{stroke:#30363d}.icon{stroke:#7c9cff}.num{fill:#7c9cff}.dot,.halo{fill:#7c9cff}
+      .loop{stroke:#ffa94d}.looptxt{fill:#ffa94d}
+    }
+    .still{display:none}
+    @media (prefers-reduced-motion:reduce){.flow{animation:none}.move{display:none}.still{display:inline}}
+  </style>
+  <rect class="bg" width="880" height="300" rx="16"/>
+
+  <path id="road" class="road" d="M88 34 H792"/>
+
+  <!-- 1 Вход -->
+  <g transform="translate(18,60)">
+    <rect class="card" width="140" height="150" rx="12"/>
+    <text class="num" x="14" y="26">1</text>
+    <path class="icon" d="M56 34 h28 v22 h-28z M70 56 v10 M62 72 h16"/>
+    <text class="ttl" x="70" y="104" text-anchor="middle">Вход</text>
+    <text class="sub" x="70" y="126" text-anchor="middle">ролик, квиз,</text>
+    <text class="sub" x="70" y="142" text-anchor="middle">реклама, канал</text>
+  </g>
+  <!-- 2 Прогрев -->
+  <g transform="translate(194,60)">
+    <rect class="card" width="140" height="150" rx="12"/>
+    <text class="num" x="14" y="26">2</text>
+    <path class="icon" d="M70 30 c10 12 10 20 0 34 c-10-14-10-22 0-34z M60 70 h20"/>
+    <text class="ttl" x="70" y="104" text-anchor="middle">Прогрев</text>
+    <text class="sub" x="70" y="126" text-anchor="middle">бесплатный курс,</text>
+    <text class="sub" x="70" y="142" text-anchor="middle">бот, история</text>
+  </g>
+  <!-- 3 Продажа -->
+  <g transform="translate(370,60)">
+    <rect class="card" width="140" height="150" rx="12"/>
+    <text class="num" x="14" y="26">3</text>
+    <path class="icon" d="M54 44 h32 l-4 22 h-24z M58 44 l6-12 M82 44 l-6-12"/>
+    <text class="ttl" x="70" y="104" text-anchor="middle">Продажа</text>
+    <text class="sub" x="70" y="126" text-anchor="middle">вебинар, диалог,</text>
+    <text class="sub" x="70" y="142" text-anchor="middle">КП, оплата</text>
+  </g>
+  <!-- 4 Сопровождение -->
+  <g transform="translate(546,60)">
+    <rect class="card" width="140" height="150" rx="12"/>
+    <text class="num" x="14" y="26">4</text>
+    <path class="icon" d="M70 68 l-16-16 a9 9 0 0 1 16-10 a9 9 0 0 1 16 10z"/>
+    <text class="ttl" x="70" y="104" text-anchor="middle" style="font-size:16px">Сопровождение</text>
+    <text class="sub" x="70" y="126" text-anchor="middle">первый результат,</text>
+    <text class="sub" x="70" y="142" text-anchor="middle">поддержка</text>
+  </g>
+  <!-- 5 Рост -->
+  <g transform="translate(722,60)">
+    <rect class="card" width="140" height="150" rx="12"/>
+    <text class="num" x="14" y="26">5</text>
+    <path class="icon" d="M52 68 l12-14 l10 8 l14-22 M80 40 h8 v8"/>
+    <text class="ttl" x="70" y="104" text-anchor="middle">Рост</text>
+    <text class="sub" x="70" y="126" text-anchor="middle">цифры, просадки,</text>
+    <text class="sub" x="70" y="142" text-anchor="middle">следующая продажа</text>
+  </g>
+
+  <!-- петля Докрутки -->
+  <path class="loop flow" d="M792 212 C792 290 88 290 88 212"/>
+  <text class="looptxt" x="440" y="252" text-anchor="middle">Докрутка: реальные данные возвращаются в начало</text>
+
+  <!-- движущийся покупатель -->
+  <g class="move">
+    <circle class="halo" r="16">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M88 34 H792" keyPoints="0;0;0.25;0.25;0.5;0.5;0.75;0.75;1;1" keyTimes="0;0.08;0.2;0.28;0.4;0.48;0.6;0.68;0.8;1" calcMode="linear"/>
+    </circle>
+    <circle class="dot" r="8">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M88 34 H792" keyPoints="0;0;0.25;0.25;0.5;0.5;0.75;0.75;1;1" keyTimes="0;0.08;0.2;0.28;0.4;0.48;0.6;0.68;0.8;1" calcMode="linear"/>
+    </circle>
+  </g>
+  <circle class="dot still" cx="88" cy="34" r="8"/>
+</svg>

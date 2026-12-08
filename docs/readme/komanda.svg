@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Как устроена команда ГККД</title>
+  <desc id="d">Эксперт говорит только с Фиксиком. Фиксик раздаёт задачи шести направлениям, у каждого свои исполнители. Клиент мечты и Контролёр проверяют результат независимо; находки через Фиксика возвращаются тому, кто делал материал.</desc>
+  <style>
+    .bg{fill:#ffffff}
+    .box{fill:#f4f6fb;stroke:#d5dbe8;stroke-width:1.5}
+    .main{fill:#3b5bdb}
+    .maintxt{fill:#ffffff;font:700 18px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .mainsub{fill:#dbe4ff;font:400 12px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .ttl{fill:#1c2333;font:700 14px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .sub{fill:#5b6478;font:400 11.5px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .person{fill:#1c2333}
+    .chk{fill:#fff4e6;stroke:#f08c00;stroke-width:1.5}
+    .chktxt{fill:#9c4f00;font:700 14px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .line{fill:none;stroke:#c9d2e6;stroke-width:2}
+    .pulse{fill:none;stroke:#3b5bdb;stroke-width:2.5;stroke-dasharray:6 10;animation:run 1.4s linear infinite}
+    .back{fill:none;stroke:#f08c00;stroke-width:2;stroke-dasharray:5 7;animation:back 1.4s linear infinite}
+    @keyframes run{to{stroke-dashoffset:-32}}
+    @keyframes back{to{stroke-dashoffset:-24}}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#0d1117}.box{fill:#161b22;stroke:#30363d}.ttl{fill:#e6edf3}.sub{fill:#9aa4b2}
+      .person{fill:#e6edf3}.line{stroke:#30363d}.main{fill:#4263eb}.pulse{stroke:#7c9cff}
+      .chk{fill:#2b1d0e;stroke:#ffa94d}.chktxt{fill:#ffa94d}.back{stroke:#ffa94d}
+    }
+    @media (prefers-reduced-motion:reduce){.pulse,.back{animation:none}}
+  </style>
+  <rect class="bg" width="880" height="400" rx="16"/>
+
+  <!-- эксперт -->
+  <g transform="translate(60,62)">
+    <circle class="person" cx="0" cy="-14" r="11"/>
+    <path class="person" d="M-18 22 a18 18 0 0 1 36 0z"/>
+    <text class="ttl" x="0" y="46" text-anchor="middle">Эксперт</text>
+  </g>
+  <path class="line" d="M98 62 H300"/>
+  <path class="pulse" d="M98 62 H300"/>
+  <text class="sub" x="199" y="50" text-anchor="middle">один собеседник</text>
+
+  <!-- Фиксик -->
+  <rect class="main" x="300" y="26" width="280" height="72" rx="14"/>
+  <text class="maintxt" x="440" y="58" text-anchor="middle">Фиксик</text>
+  <text class="mainsub" x="440" y="80" text-anchor="middle">с Диагностом; пять решений — с вами</text>
+
+  <!-- проверки справа -->
+  <rect class="chk" x="640" y="26" width="210" height="72" rx="14"/>
+  <text class="chktxt" x="745" y="56" text-anchor="middle">Независимые проверки</text>
+  <text class="sub" x="745" y="78" text-anchor="middle">Клиент мечты · Контролёр</text>
+  <path class="back" d="M640 62 H580"/>
+
+  <!-- линии к направлениям -->
+  <g>
+    <path class="line" d="M440 98 V136 M85 136 H795 M85 136 V168 M227 136 V168 M369 136 V168 M511 136 V168 M653 136 V168 M795 136 V168"/>
+    <path class="pulse" d="M440 98 V136 H85 V168"/>
+    <path class="pulse" d="M440 98 V136 H795 V168"/>
+    <path class="pulse" d="M440 98 V136 H369 V168"/>
+    <path class="pulse" d="M440 98 V136 H511 V168"/>
+    <path class="pulse" d="M440 98 V136 H227 V168"/>
+    <path class="pulse" d="M440 98 V136 H653 V168"/>
+  </g>
+
+  <!-- шесть направлений -->
+  <g>
+    <g transform="translate(20,168)"><rect class="box" width="130" height="200" rx="12"/>
+      <text class="ttl" x="65" y="28" text-anchor="middle">Стратегия</text>
+      <text class="sub" x="65" y="60" text-anchor="middle">Разведчик</text>
+      <text class="sub" x="65" y="80" text-anchor="middle">Продуктолог</text>
+      <text class="sub" x="65" y="100" text-anchor="middle">Исследователь ЦА</text>
+      <text class="sub" x="65" y="120" text-anchor="middle">Архитектор</text></g>
+    <g transform="translate(162,168)"><rect class="box" width="130" height="200" rx="12"/>
+      <text class="ttl" x="65" y="28" text-anchor="middle">Вход и прогрев</text>
+      <text class="sub" x="65" y="60" text-anchor="middle">Агент контента</text>
+      <text class="sub" x="65" y="80" text-anchor="middle">Тексты</text>
+      <text class="sub" x="65" y="100" text-anchor="middle">Агент вопросов</text>
+      <text class="sub" x="65" y="120" text-anchor="middle">Агент Senler</text>
+      <text class="sub" x="65" y="140" text-anchor="middle">Реклама ВК</text>
+      <text class="sub" x="65" y="160" text-anchor="middle">Арт-директор</text>
+      <text class="sub" x="65" y="180" text-anchor="middle">Конструктор бота</text></g>
+    <g transform="translate(304,168)"><rect class="box" width="130" height="200" rx="12"/>
+      <text class="ttl" x="65" y="28" text-anchor="middle">Продажи</text>
+      <text class="sub" x="65" y="60" text-anchor="middle">Агент КП</text>
+      <text class="sub" x="65" y="80" text-anchor="middle">Тексты</text>
+      <text class="sub" x="65" y="100" text-anchor="middle">Арт-директор</text>
+      <text class="sub" x="65" y="120" text-anchor="middle">Конструктор бота</text></g>
+    <g transform="translate(446,168)"><rect class="box" width="130" height="200" rx="12"/>
+      <text class="ttl" x="65" y="28" text-anchor="middle">Вебинары</text>
+      <text class="ttl" x="65" y="46" text-anchor="middle">и запуски</text>
+      <text class="sub" x="65" y="76" text-anchor="middle">Архитектор</text>
+      <text class="sub" x="65" y="96" text-anchor="middle">Тексты</text>
+      <text class="sub" x="65" y="116" text-anchor="middle">Арт-директор</text>
+      <text class="sub" x="65" y="136" text-anchor="middle">Конструктор бота</text></g>
+    <g transform="translate(588,168)"><rect class="box" width="130" height="200" rx="12"/>
+      <text class="ttl" x="65" y="28" text-anchor="middle">Сопровождение</text>
+      <text class="sub" x="65" y="60" text-anchor="middle">Тексты</text>
+      <text class="sub" x="65" y="80" text-anchor="middle">Продуктолог</text>
+      <text class="sub" x="65" y="100" text-anchor="middle">Арт-директор</text>
+      <text class="sub" x="65" y="120" text-anchor="middle">Конструктор бота</text></g>
+    <g transform="translate(730,168)"><rect class="box" width="130" height="200" rx="12"/>
+      <text class="ttl" x="65" y="28" text-anchor="middle">Аналитика</text>
+      <text class="ttl" x="65" y="46" text-anchor="middle">и рост</text>
+      <text class="sub" x="65" y="76" text-anchor="middle">Докрутка</text></g>
+  </g>
+</svg>
