@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Пять решений эксперта в ГККД</title>
+  <desc id="d">Помощники по очереди готовят варианты: Диагност, Разведчик, Продуктолог, Исследователь ЦА и Архитектор. После каждого эксперт выбирает: профиль, направление, продукт и цену, как сказать людям, путь покупателя. Затем Тексты, Арт-директор и Конструктор бота делают материалы, Клиент мечты и Контролёр их проверяют, и получается готовая папка проекта.</desc>
+  <style>
+    .bg{fill:#ffffff}
+    .card{fill:#f4f6fb;stroke:#d5dbe8;stroke-width:1.5}
+    .role{fill:#1c2333;font:700 13px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .sub{fill:#5b6478;font:400 12px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .fork{fill:#fff4e6;stroke:#f08c00;stroke-width:1.5}
+    .you{fill:#c46a00;font:600 11px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .ftxt{fill:#9c4f00;font:700 13px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .done{fill:#ebfbee;stroke:#2f9e44;stroke-width:1.5}
+    .dtxt{fill:#2b8a3e;font:700 13px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .link{fill:none;stroke:#c9d2e6;stroke-width:2}
+    .road{fill:none;stroke:#c9d2e6;stroke-width:4;stroke-linecap:round}
+    .note{fill:#5b6478;font:400 13px -apple-system,'Segoe UI',Roboto,sans-serif}
+    .dot{fill:#3b5bdb}
+    .halo{fill:#3b5bdb;opacity:.18}
+    .glow{fill:none;stroke:#f08c00;stroke-width:4;opacity:0}
+    .glow.ok{stroke:#2f9e44}
+    .still{display:none}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#0d1117}.card{fill:#161b22;stroke:#30363d}.role{fill:#e6edf3}.sub,.note{fill:#9aa4b2}
+      .fork{fill:#2b1d0e;stroke:#ffa94d}.you,.ftxt{fill:#ffa94d}.glow{stroke:#ffa94d}
+      .done{fill:#0f2a17;stroke:#51cf66}.dtxt{fill:#69db7c}.glow.ok{stroke:#51cf66}
+      .link,.road{stroke:#30363d}.dot,.halo{fill:#7c9cff}
+    }
+    @media (prefers-reduced-motion:reduce){.glow{display:none}.move{display:none}.still{display:inline}}
+  </style>
+  <rect class="bg" width="880" height="320" rx="16"/>
+
+  <!-- помощники -->
+  <g class="sub" text-anchor="middle">
+    <g transform="translate(10,20)"><rect class="card" width="130" height="84" rx="12"/>
+      <text class="role" x="65" y="30">Диагност</text><text x="65" y="52">до 15 коротких</text><text x="65" y="68">вопросов</text></g>
+    <g transform="translate(156,20)"><rect class="card" width="130" height="84" rx="12"/>
+      <text class="role" x="65" y="30">Разведчик</text><text x="65" y="52">что ищут</text><text x="65" y="68">люди</text></g>
+    <g transform="translate(302,20)"><rect class="card" width="130" height="84" rx="12"/>
+      <text class="role" x="65" y="30">Продуктолог</text><text x="65" y="52">продукт</text><text x="65" y="68">и цена</text></g>
+    <g transform="translate(448,20)"><rect class="card" width="130" height="84" rx="12"/>
+      <text class="role" x="65" y="30">Исследователь ЦА</text><text x="65" y="52">слова</text><text x="65" y="68">клиентов</text></g>
+    <g transform="translate(594,20)"><rect class="card" width="130" height="84" rx="12"/>
+      <text class="role" x="65" y="30">Архитектор</text><text x="65" y="52">карта</text><text x="65" y="68">воронки</text></g>
+    <g transform="translate(740,20)"><rect class="card" width="130" height="84" rx="12"/>
+      <text class="role" x="65" y="30">Сборка</text><text x="65" y="52">тексты, арт, бот</text><text x="65" y="68">и две проверки</text></g>
+  </g>
+
+  <!-- связи -->
+  <path class="link" d="M75 104 V134 M221 104 V134 M367 104 V134 M513 104 V134 M659 104 V134 M805 104 V134"/>
+
+  <!-- развилки -->
+  <g text-anchor="middle">
+    <g transform="translate(10,134)"><path class="fork" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"/>
+      <path class="glow" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="linear" values="1;1;0;0" keyTimes="0;0.111;0.167;1"/></path>
+      <text class="you" x="65" y="22">Вы решаете</text><text class="ftxt" x="65" y="48">1. Профиль</text></g>
+    <g transform="translate(156,134)"><path class="fork" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"/>
+      <path class="glow" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="linear" values="0;0;1;1;0;0" keyTimes="0;0.167;0.184;0.278;0.334;1"/></path>
+      <text class="you" x="65" y="22">Вы решаете</text><text class="ftxt" x="65" y="48">2. Направление</text></g>
+    <g transform="translate(302,134)"><path class="fork" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"/>
+      <path class="glow" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="linear" values="0;0;1;1;0;0" keyTimes="0;0.333;0.350;0.444;0.500;1"/></path>
+      <text class="you" x="65" y="22">Вы решаете</text><text class="ftxt" x="65" y="44">3. Продукт</text><text class="ftxt" x="65" y="61">и цена</text></g>
+    <g transform="translate(448,134)"><path class="fork" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"/>
+      <path class="glow" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="linear" values="0;0;1;1;0;0" keyTimes="0;0.500;0.517;0.611;0.667;1"/></path>
+      <text class="you" x="65" y="22">Вы решаете</text><text class="ftxt" x="65" y="44">4. Как сказать</text><text class="ftxt" x="65" y="61">людям</text></g>
+    <g transform="translate(594,134)"><path class="fork" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"/>
+      <path class="glow" d="M14 0 H116 L130 40 L116 80 H14 L0 40z"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="linear" values="0;0;1;1;0;0" keyTimes="0;0.667;0.684;0.778;0.834;1"/></path>
+      <text class="you" x="65" y="22">Вы решаете</text><text class="ftxt" x="65" y="44">5. Путь</text><text class="ftxt" x="65" y="61">покупателя</text></g>
+    <g transform="translate(740,134)"><rect class="done" width="130" height="80" rx="14"/>
+      <rect class="glow ok" width="130" height="80" rx="14"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="linear" values="0;0;1;1" keyTimes="0;0.833;0.85;1"/></rect>
+      <text class="dtxt" x="65" y="36">Готовая папка</text><text class="dtxt" x="65" y="54">проекта</text></g>
+  </g>
+
+  <!-- дорога -->
+  <path class="road" d="M75 248 H805"/>
+  <g class="move">
+    <circle class="halo" r="16">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M75 248 H805" calcMode="linear" keyPoints="0;0;0.2;0.2;0.4;0.4;0.6;0.6;0.8;0.8;1;1" keyTimes="0;0.111;0.167;0.278;0.333;0.444;0.5;0.611;0.667;0.778;0.833;1"/>
+    </circle>
+    <circle class="dot" r="8">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M75 248 H805" calcMode="linear" keyPoints="0;0;0.2;0.2;0.4;0.4;0.6;0.6;0.8;0.8;1;1" keyTimes="0;0.111;0.167;0.278;0.333;0.444;0.5;0.611;0.667;0.778;0.833;1"/>
+    </circle>
+  </g>
+  <circle class="dot still" cx="805" cy="248" r="8"/>
+
+  <text class="note" x="440" y="294" text-anchor="middle">На каждой развилке — 2–3 варианта, рекомендация Фиксика и одна причина</text>
+</svg>
