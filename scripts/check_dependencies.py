@@ -16,6 +16,7 @@ ROUTE_DEPENDENCIES = {
     "hvco": {"promt-hvco", "promt-copywriting"},
     "clip": {"prompt-clip-landing", "promt-copywriting"},
     "copywriting": {"promt-copywriting"},
+    "threads": {"prompt-threads-content"},
 }
 
 
@@ -34,7 +35,7 @@ def read_manifest(path):
             raise ValueError("dependency schema")
         routes = item["routes"]
         if (not isinstance(routes, list) or not routes or
-                any(r not in ("audience", "hvco", "clip", "copywriting") for r in routes) or
+                any(r not in ROUTE_DEPENDENCIES for r in routes) or
                 len(set(routes)) != len(routes)):
             raise ValueError("invalid routes")
         name = item["name"]
@@ -124,7 +125,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repos-root", type=Path, required=True,
                         help="directory containing the named sibling checkouts ")
-    parser.add_argument("--route", choices=("audience", "hvco", "clip", "copywriting"))
+    parser.add_argument("--route", choices=tuple(ROUTE_DEPENDENCIES))
     args = parser.parse_args(argv)
     try:
         entries = select_entries(read_manifest(REPOSITORY / "dependencies.json"), args.route)

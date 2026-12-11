@@ -51,7 +51,7 @@
    ```
 3. **Прочитать [INSTALL.md](INSTALL.md) целиком** и выполнить §1–3.
 
-   Четыре компонента ставятся по коммитам из [dependencies.json](dependencies.json):
+   Пять компонентов ставятся по коммитам из [dependencies.json](dependencies.json):
    - подходящий существующий клон используется повторно;
    - новый клон: `git clone --no-checkout`, затем `git checkout --detach <commit>` только внутри него;
    - существующий клон с другой ревизией или с правками не переключать: создать отдельный корень зависимостей.
@@ -245,6 +245,7 @@
 | [HVCO](https://github.com/BermanRoman/promt-hvco) | История-магнит: бесплатный материал, который сразу даёт обещанную пользу |
 | [Клип-лендинг](https://github.com/BermanRoman/prompt-clip-landing) | Пять связанных страниц по истории героя |
 | [Копирайтинг](https://github.com/BermanRoman/promt-copywriting) | Инфостиль и проверка текста |
+| [Threads](https://github.com/BermanRoman/prompt-threads-content) | Бригада Threads: быстро проверить, какая тема залетит, и отдать победителя в ролик |
 
 Точные версии — в [dependencies.json](dependencies.json), входы — в [адаптере компонентов](integrations/components.md).
 

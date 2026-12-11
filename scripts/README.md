@@ -12,17 +12,18 @@ python3 scripts/check_dependencies.py --repos-root /path/to/sibling-repositories
 python3 scripts/check_dependencies.py --repos-root /path/to/sibling-repositories --route hvco
 python3 scripts/check_dependencies.py --repos-root /path/to/sibling-repositories --route clip
 python3 scripts/check_dependencies.py --repos-root /path/to/sibling-repositories --route copywriting
+python3 scripts/check_dependencies.py --repos-root /path/to/sibling-repositories --route threads
 ```
 
 `--repos-root` обязателен и указывает на каталог соседних репозиториев с именами из [манифеста](../dependencies.json).
 
-Без `--route` проверяются все зависимости; `audience` проверяет исследование, `hvco` и `clip` — свой компонент и copywriting, `copywriting` — только методички письма и восприятия на слух.
+Без `--route` проверяются все зависимости; `audience` проверяет исследование, `hvco` и `clip` — свой компонент и copywriting, `copywriting` — только методички письма и восприятия на слух, `threads` — бригаду Threads.
 
 Недоступный компонент другого маршрута не блокирует выбранный маршрут, но схема манифеста всегда проверяется целиком.
 
 Отсутствующий или неполный выбранный маршрут отклоняется как неверный манифест: `hvco` и `clip` обязательно включают собственный компонент и `promt-copywriting`.
 
-Без `--route` манифест должен покрывать все четыре маршрута.
+Без `--route` манифест должен покрывать все пять маршрутов.
 
 HEAD должен точно совпадать с полным закреплённым SHA: другой коммит отклоняется даже при одинаковых используемых файлах.
 

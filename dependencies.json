@@ -76,6 +76,34 @@
         "hvco",
         "clip"
       ]
+    },
+    {
+      "name": "prompt-threads-content",
+      "url": "https://github.com/BermanRoman/prompt-threads-content.git",
+      "revision": "f1b54fee65766ac2b6c1c575ed3687fea94ef0f9",
+      "files": [
+        "AGENTS.md",
+        "threads-content.md",
+        "workflow.md",
+        "input-contract.md",
+        "methodology.md",
+        "integrations/gkkd.md",
+        "roles/writer.md",
+        "roles/editor.md",
+        "roles/target-reader.md",
+        "roles/scout.md",
+        "roles/analyst.md",
+        "templates/day.md",
+        "templates/profile.md",
+        "templates/inputs.md",
+        "templates/log.md",
+        "scripts/check_posts.py",
+        "scripts/threads_harvest.js"
+      ],
+      "purpose": "Pinned local methodology: threads brigade.",
+      "routes": [
+        "threads"
+      ]
     }
   ]
 }
