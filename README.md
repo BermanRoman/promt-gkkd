@@ -161,7 +161,7 @@
 | Направление | Результат |
 |---|---|
 | [Стратегия](teams/strategy.md) | Исследование, продукт, аудитория и путь покупателя |
-| [Вход и прогрев](teams/nurture.md) | Входные материалы, [бесплатный курс или учебник](knowledge/free-training.md), [квиз](knowledge/quiz.md), [контент в Telegram, Instagram и Threads](knowledge/content.md), [реклама ВК и боты Senler](knowledge/senler-vk-ads.md) |
+| [Вход и прогрев](teams/nurture.md) | Входные материалы, [бесплатный курс или учебник](knowledge/free-training.md), [квиз](knowledge/quiz.md), [игровые воронки](knowledge/game-funnel.md), [контент в Telegram, Instagram и Threads](knowledge/content.md), [реклама ВК и боты Senler](knowledge/senler-vk-ads.md) |
 | [Продажи](teams/sales.md) | Диалог, предложение, возражения, оплата; [адресное коммерческое предложение бизнесу](knowledge/commercial-proposal.md) |
 | [Вебинары и запуски](teams/launches.md) | Сценарий, [драматургия](knowledge/dramaturgy.md), слайды, регистрация, эфир, запись, календарь |
 | [Сопровождение](teams/delivery.md) | Первый результат, поддержка, обратная связь, следующий шаг |
