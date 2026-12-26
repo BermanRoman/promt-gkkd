@@ -3,7 +3,7 @@
     {
       "name": "prompt-audience-research",
       "url": "https://github.com/BermanRoman/prompt-audience-research.git",
-      "revision": "375c633fe7bfab7dda333824ea03a44f30debcb4",
+      "revision": "f331446e07802309250d2758cd42627d6b5bc92b",
       "files": [
         "AGENTS.md",
         "audience-research.md",
@@ -26,7 +26,7 @@
     {
       "name": "promt-hvco",
       "url": "https://github.com/BermanRoman/promt-hvco.git",
-      "revision": "6c6e2a69059947217e69691e057fe018917b8ed9",
+      "revision": "6fa15142a5082e87a1eb996d24d938fd4985830a",
       "files": [
         "AGENTS.md",
         "hvco.md",
@@ -45,7 +45,7 @@
     {
       "name": "prompt-clip-landing",
       "url": "https://github.com/BermanRoman/prompt-clip-landing.git",
-      "revision": "ea7b85ddc20197721312171089352ca72368c921",
+      "revision": "18f4c6878807504e8f974c1387c6c0a88dcd5934",
       "files": [
         "AGENTS.md",
         "clip-landing.md",
@@ -64,7 +64,7 @@
     {
       "name": "promt-copywriting",
       "url": "https://github.com/BermanRoman/promt-copywriting.git",
-      "revision": "55c1284b0f6aed87c11ec2fd0cd79bb7861ec96a",
+      "revision": "13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee",
       "files": [
         "AGENTS.md",
         "methodology-copywriting.md",
@@ -80,7 +80,7 @@
     {
       "name": "prompt-threads-content",
       "url": "https://github.com/BermanRoman/prompt-threads-content.git",
-      "revision": "f1b54fee65766ac2b6c1c575ed3687fea94ef0f9",
+      "revision": "4ddc7d6bf1c090602232fdd31a5b81e90256f724",
       "files": [
         "AGENTS.md",
         "threads-content.md",
